@@ -29,6 +29,7 @@ BuildRequires:  cmake(KF6XmlGui)
 BuildRequires:	cmake(KDEGames6)
 BuildRequires:	cmake(KF6TextWidgets)
 BuildRequires:	cmake(KF6DocTools)
+BuildRequires:	cmake(KF6IconThemes)
 BuildRequires:  qt6-qtbase-theme-gtk3
 
 BuildSystem:	cmake
